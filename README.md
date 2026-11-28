@@ -32,6 +32,7 @@ Precio: USD 19
 - [¿Es seguro Obsidian? Privacidad y cifrado de tus notas](https://yabianskysempire.github.io/fundador/articulos/es-seguro-obsidian.html)
 - [Cómo preparar una conversación difícil en tu negocio](https://yabianskysempire.github.io/fundador/articulos/como-preparar-una-conversacion-dificil-en-tu-negocio.html)
 - [Cómo definir a tu cliente ideal \(con ejemplo y plantilla\)](https://yabianskysempire.github.io/fundador/articulos/cliente-ideal.html)
+- [Análisis de la competencia: cómo hacerlo paso a paso](https://yabianskysempire.github.io/fundador/articulos/analisis-de-la-competencia.html)
 - [Zettelkasten en Obsidian: método y paso a paso](https://yabianskysempire.github.io/fundador/articulos/zettelkasten-en-obsidian.html)
 - [Rutina de cierre del día para fundadores en 10 minutos](https://yabianskysempire.github.io/fundador/articulos/rutina-de-cierre-del-dia-para-fundadores-en-10-minutos.html)
 - [Reunión de inicio de proyecto: agenda y plantilla](https://yabianskysempire.github.io/fundador/articulos/reunion-de-inicio-de-proyecto.html)
