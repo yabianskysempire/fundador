@@ -32,6 +32,7 @@ Precio: USD 19
 - [Cómo hacer un presupuesto mensual para tu negocio](https://yabianskysempire.github.io/fundador/articulos/presupuesto-mensual-negocio.html)
 - [Plan de lanzamiento de un producto digital](https://yabianskysempire.github.io/fundador/articulos/plan-de-lanzamiento-producto-digital.html)
 - [Migrar de Evernote a Obsidian: guía paso a paso](https://yabianskysempire.github.io/fundador/articulos/migrar-de-evernote-a-obsidian.html)
+- [Fórmulas en Bases de Obsidian: ejemplos para tu negocio](https://yabianskysempire.github.io/fundador/articulos/formulas-en-bases-de-obsidian.html)
 - [¿Es seguro Obsidian? Privacidad y cifrado de tus notas](https://yabianskysempire.github.io/fundador/articulos/es-seguro-obsidian.html)
 - [Cómo preparar una conversación difícil en tu negocio](https://yabianskysempire.github.io/fundador/articulos/como-preparar-una-conversacion-dificil-en-tu-negocio.html)
 - [Cómo definir a tu cliente ideal \(con ejemplo y plantilla\)](https://yabianskysempire.github.io/fundador/articulos/cliente-ideal.html)
