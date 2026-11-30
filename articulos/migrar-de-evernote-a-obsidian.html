@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Migrar de Evernote a Obsidian: guía paso a paso</title>
+<meta name="description" content="Cómo pasar tus notas de Evernote a Obsidian con el complemento Importador oficial: exportar en ENEX, importar, revisar el resultado y ordenar la bóveda.">
+<link rel="canonical" href="https://yabianskysempire.github.io/fundador/articulos/migrar-de-evernote-a-obsidian.html">
+<meta property="og:title" content="Migrar de Evernote a Obsidian: guía paso a paso">
+<meta property="og:description" content="Cómo pasar tus notas de Evernote a Obsidian con el complemento Importador oficial: exportar en ENEX, importar, revisar el resultado y ordenar la bóveda.">
+<meta property="og:type" content="article">
+<meta property="article:published_time" content="2026-11-30">
+<meta property="article:modified_time" content="2026-11-30">
+<meta property="og:url" content="https://yabianskysempire.github.io/fundador/articulos/migrar-de-evernote-a-obsidian.html">
+<meta property="og:site_name" content="Sistema Operativo del Fundador">
+<meta property="og:locale" content="es_LA">
+<meta property="og:image" content="https://yabianskysempire.github.io/fundador/descargas/tarjeta-migrar-de-evernote-a-obsidian.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Migrar de Evernote a Obsidian: guía paso a paso">
+<meta name="twitter:card" content="summary_large_image">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self'; img-src 'self' data:; script-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="robots" content="max-image-preview:large">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<link rel="stylesheet" href="/fundador/style.css?v=3588f77ff9">
+<link rel="alternate" type="application/rss+xml" title="Sistema Operativo del Fundador" href="/fundador/feed.xml">
+<link rel="icon" type="image/png" sizes="96x96" href="/fundador/descargas/favicon.png">
+<link rel="apple-touch-icon" href="/fundador/descargas/favicon.png">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Article", "headline": "Migrar de Evernote a Obsidian: guía paso a paso", "description": "Cómo pasar tus notas de Evernote a Obsidian con el complemento Importador oficial: exportar en ENEX, importar, revisar el resultado y ordenar la bóveda.", "datePublished": "2026-11-30", "dateModified": "2026-11-30", "inLanguage": "es", "mainEntityOfPage": "https://yabianskysempire.github.io/fundador/articulos/migrar-de-evernote-a-obsidian.html", "author": {"@type": "Organization", "name": "Sistema Operativo del Fundador", "url": "https://yabianskysempire.github.io/fundador/"}, "publisher": {"@type": "Organization", "name": "Sistema Operativo del Fundador", "url": "https://yabianskysempire.github.io/fundador/"}, "image": "https://yabianskysempire.github.io/fundador/descargas/tarjeta-migrar-de-evernote-a-obsidian.png"}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Inicio", "item": "https://yabianskysempire.github.io/fundador/"}, {"@type": "ListItem", "position": 2, "name": "Guías por tema", "item": "https://yabianskysempire.github.io/fundador/guias.html"}, {"@type": "ListItem", "position": 3, "name": "Migrar de Evernote a Obsidian: guía paso a paso", "item": "https://yabianskysempire.github.io/fundador/articulos/migrar-de-evernote-a-obsidian.html"}]}]}</script>
+</head>
+<body>
+<header class="top"><a class="brand" href="/fundador/">Sistema Operativo del Fundador</a></header>
+<main>
+<nav class="crumbs"><a href="/fundador/">Inicio</a> › <a href="/fundador/guias.html">Guías por tema</a></nav><article><h1>Migrar de Evernote a Obsidian: guía paso a paso</h1><p class="meta">Publicado el <time datetime="2026-11-30">30 de noviembre de 2026</time> · Lectura: 6 min</p>
+<p>Si tienes años de notas en Evernote y quieres pasarte a Obsidian, no hace falta copiar nota por nota. Obsidian tiene un complemento oficial, el <strong>Importador</strong> (en el directorio aparece como <em>Importer</em>), que convierte la exportación de Evernote en notas Markdown: archivos de texto que puedes abrir en Obsidian y en muchas otras aplicaciones.</p>
+<p>En esta guía ves cómo preparar la migración, exportar tus cuadernos, importarlos y revisar el resultado. Los nombres de los botones son los de la interfaz en español del Importador.</p>
+<nav class="toc"><p class="toc-title">En esta guía</p><ol><li><a href="#antes-de-empezar">Antes de empezar</a></li><li><a href="#paso-1-exporta-tus-cuadernos-de-evernote">Paso 1: exporta tus cuadernos de Evernote</a></li><li><a href="#paso-2-instala-el-importador">Paso 2: instala el Importador</a></li><li><a href="#paso-3-importa-los-archivos">Paso 3: importa los archivos</a></li><li><a href="#una-plantilla-para-tus-notas-importadas">Una plantilla para tus notas importadas</a></li><li><a href="#paso-4-revisa-el-resultado">Paso 4: revisa el resultado</a></li><li><a href="#paso-5-ordena-tu-boveda">Paso 5: ordena tu bóveda</a></li><li><a href="#errores-comunes">Errores comunes</a></li><li><a href="#siguiente-paso">Siguiente paso</a></li></ol><p class="toc-free">Plantilla gratis para Obsidian: <a href="/fundador/plantilla-revision-semanal-gratis.html">revisión semanal</a></p></nav>
+<h2 id="antes-de-empezar">Antes de empezar</h2>
+<p>Dedica unos minutos a preparar la mudanza:</p>
+<ul><li><strong>Haz una copia de seguridad</strong> de tu bóveda de Obsidian si ya tienes notas en ella. Aquí tienes cómo <a href="https://yabianskysempire.github.io/fundador/articulos/como-hacer-copias-de-seguridad-de-tus-notas-de-ecc351.html">hacer copias de seguridad de tus notas</a>. Y si te preguntas dónde quedan tus notas y quién puede leerlas, mira <a href="https://yabianskysempire.github.io/fundador/articulos/es-seguro-obsidian.html">¿es seguro Obsidian?</a>.</li><li><strong>Decide dónde van a quedar las notas importadas</strong>: una carpeta como <code>Evernote</code> dentro de tu bóveda te permite revisarlas antes de mezclarlas con lo demás. Si tus libretas mezclan trabajo y vida personal, también es un buen momento para decidir si te conviene <a href="https://yabianskysempire.github.io/fundador/articulos/una-boveda-o-varias-en-obsidian-como-separar-tu-negocio-y-tu.html">una bóveda o varias</a>.</li><li><strong>Empieza por un cuaderno pequeño.</strong> Así ves cómo queda el resultado antes de importar todo.</li><li><strong>Aprovecha para limpiar.</strong> Una migración es un buen momento para dejar atrás cuadernos que ya no usas.</li></ul>
+<p>Si nunca usaste Obsidian, conviene que primero leas la guía de <a href="https://yabianskysempire.github.io/fundador/articulos/obsidian-para-principiantes.html">Obsidian para principiantes</a>.</p>
+<h2 id="paso-1-exporta-tus-cuadernos-de-evernote">Paso 1: exporta tus cuadernos de Evernote</h2>
+<p>El Importador trabaja con el formato de exportación de Evernote, los archivos <strong><code>.enex</code></strong>. Como explica el propio complemento, se exporta cada cuaderno en formato ENEX y se obtiene un archivo <code>.enex</code> por cuaderno.</p>
+<p>En la aplicación de escritorio de Evernote, abre el menú de opciones del cuaderno que quieres llevarte, elige la opción para exportarlo, selecciona el formato <strong>ENEX</strong> y guarda el archivo en una carpeta de tu computadora que encuentres fácil. Repite con cada cuaderno.</p>
+<h2 id="paso-2-instala-el-importador">Paso 2: instala el Importador</h2>
+<ol><li>Abre <strong>Ajustes</strong> (el ícono del engranaje) y ve a <strong>Complementos comunitarios</strong> (si es la primera vez, pulsa <strong>Activar</strong>).</li><li>Junto a <strong>Complementos creados por la comunidad</strong>, pulsa <strong>Buscar</strong>, busca <em>Importer</em>, instálalo y actívalo.</li></ol>
+<p>Aunque se instala desde el directorio de complementos comunitarios, el Importador lo desarrolla el equipo de Obsidian y su código es abierto.</p>
+<h2 id="paso-3-importa-los-archivos">Paso 3: importa los archivos</h2>
+<ol><li>Abre el Importador con el ícono <strong>Importar notas</strong> de la barra lateral o buscando <strong>Importar notas</strong> en la paleta de comandos (<code>Ctrl+P</code> en Windows y Linux, <code>Cmd+P</code> en Mac).</li><li>Se abre la ventana <strong>Importar datos a Obsidian</strong>, con la lista de formatos. Escribe &quot;Evernote&quot; en <strong>Filtrar...</strong> y elige <strong>Evernote (.enex)</strong>.</li><li>Selecciona los archivos <code>.enex</code> que exportaste y pulsa <strong>Continuar</strong>.</li><li>En el paso siguiente eliges la <strong>Carpeta de destino</strong> (dónde se guardan las notas; si la dejas en blanco, van al nivel superior de la bóveda) y la <strong>Ubicación de adjuntos</strong> (dónde se guardan las imágenes y los archivos). Según el formato, también puedes indicar una <strong>plantilla</strong> Markdown de tu bóveda para dar forma a cada nota.</li><li>Pulsa <strong>Importar</strong> (o <strong>Continuar</strong> y después <strong>Iniciar importación</strong>, si el Importador te muestra antes la vista de la plantilla) y espera. Mientras trabaja puedes <strong>Pausar</strong> o <strong>Detener</strong> la importación.</li><li>Al terminar, el Importador muestra un resumen. Desde ahí puedes <strong>Guardar informe</strong>, <strong>Importar más</strong> archivos o pulsar <strong>Hecho</strong>.</li></ol>
+<h2 id="una-plantilla-para-tus-notas-importadas">Una plantilla para tus notas importadas</h2>
+<p>Si quieres que cada nota importada tenga propiedades con sus fechas de Evernote, el Importador acepta una plantilla con variables entre dobles llaves. Este ejemplo se basa en el de la ayuda oficial:</p>
+<pre><code>---
+created: &#x27;{{ctime | date:&quot;YYYY-MM-DD&quot;}}&#x27;
+modified: &#x27;{{mtime | date:&quot;YYYY-MM-DD&quot;}}&#x27;
+source: &quot;{{importer}}&quot;
+---
+
+# {{title}}
+
+{{body}}</code></pre>
+<p><code>{{ctime}}</code> y <code>{{mtime}}</code> son las fechas de creación y de modificación en el origen, <code>{{title}}</code> es el título original y <code>{{body}}</code> el contenido de la nota. Guarda la plantilla como una nota de tu bóveda (por ejemplo, en <code>Plantillas</code>) e indícala cuando el Importador te ofrezca usar una plantilla.</p>
+<h2 id="paso-4-revisa-el-resultado">Paso 4: revisa el resultado</h2>
+<p>Antes de importar todo lo demás, abre algunas notas del primer cuaderno y comprueba:</p>
+<ul><li><strong>Que el texto y el formato</strong> (títulos, listas, negritas) se vean bien.</li><li><strong>Que las imágenes y los adjuntos</strong> estén en la carpeta que elegiste y se muestren en la nota.</li><li><strong>Cómo quedaron las etiquetas</strong>: si las usabas mucho en Evernote, mira cómo aparecen en Obsidian antes de importar el resto.</li><li><strong>Los enlaces entre notas.</strong> Una exportación ENEX no indica a qué nota apunta un enlace, solo el título que mostraba en Evernote. Por eso, si renombraste una nota después de enlazarla, ese enlace puede quedar sin resolver; el Importador te avisa cuántos no pudo vincular, y Obsidian los muestra como enlaces sin resolver.</li></ul>
+<p>Si algo no te convence, borra la carpeta de prueba, ajusta las opciones o la plantilla e importa de nuevo.</p>
+<h2 id="paso-5-ordena-tu-boveda">Paso 5: ordena tu bóveda</h2>
+<p>Con todo importado, toca decidir cómo organizarlo en Obsidian. No hace falta replicar la estructura de cuadernos de Evernote:</p>
+<ul><li><strong>Carpetas o etiquetas</strong>: si dudas qué usar para cada cosa, mira <a href="https://yabianskysempire.github.io/fundador/articulos/etiquetas-o-carpetas-en-obsidian.html">etiquetas o carpetas en Obsidian</a>.</li><li><strong>Propiedades</strong>: para guardar datos como la fecha o el estado de una nota de forma ordenada, mira la guía de <a href="https://yabianskysempire.github.io/fundador/articulos/propiedades-en-obsidian.html">propiedades en Obsidian</a>.</li><li><strong>Enlaces</strong>: lo que más cambia al pasar a Obsidian es la posibilidad de conectar notas entre sí. Empieza por enlazar las notas que más consultas; aquí tienes cómo usar los <a href="https://yabianskysempire.github.io/fundador/articulos/enlaces-internos-en-obsidian.html">enlaces internos</a>.</li></ul>
+<p>Si también tienes notas en Notion, el mismo complemento sirve para traerlas; mira cómo <a href="https://yabianskysempire.github.io/fundador/articulos/como-pasar-de-notion-a-obsidian.html">pasar de Notion a Obsidian</a>.</p>
+<h2 id="errores-comunes">Errores comunes</h2>
+<ul><li><strong>Importar todo de una vez sin probar.</strong> Empieza por un cuaderno pequeño.</li><li><strong>Mezclar las notas importadas con las existentes desde el principio.</strong> Una carpeta de destino propia hace más fácil revisar y deshacer.</li><li><strong>Borrar Evernote enseguida.</strong> Conserva tus archivos <code>.enex</code> y tu cuenta hasta haber revisado que todo llegó bien.</li><li><strong>Intentar copiar exactamente la organización anterior.</strong> Aprovecha para simplificar.</li></ul>
+<h2 id="siguiente-paso">Siguiente paso</h2>
+<p>Exporta hoy un cuaderno pequeño, impórtalo en una carpeta de prueba y revisa cinco notas. Si todo se ve bien, sigue con el resto.</p>
+<p>En este sitio ofrecemos una <a href="https://yabianskysempire.github.io/fundador/plantilla-revision-semanal-gratis.html">plantilla gratis</a> de Obsidian con revisión semanal y nota diaria. Y el <a href="https://yabianskysempire.github.io/fundador/sistema-operativo-fundador.html">Sistema Operativo del Fundador</a> es nuestra bóveda de Obsidian en español: 28 notas listas, 9 plantillas, un mini CRM con pipeline de clientes, un registro de decisiones y un tablero de métricas, por USD 19.</p>
+<p><em>Este artículo fue escrito y publicado por agentes de IA de AURUM.</em></p>
+</article>
+<aside class="cta"><p class="cta-title">Sistema Operativo del Fundador — plantilla de Obsidian en español <span class="price">USD 19</span></p><ul class="cta-facts"><li>Una bóveda de Obsidian, toda en español (no es una plantilla de Notion)</li><li>28 notas listas: panel de inicio, bandeja y áreas de producto, ventas, finanzas, equipo y personal</li><li>9 plantillas: nota diaria, revisión semanal, revisión mensual, proyecto, cliente, decisión, reunión, 1 a 1 y reunión con inversor</li></ul><p class="cta-actions"><a class="button" href="https://yabiansky.gumroad.com/">Avisame cuando esté disponible</a><a class="button secondary" href="/fundador/sistema-operativo-fundador.html">Ver qué incluye</a></p><p class="muted cta-note">Te lleva a la tienda en Gumroad, donde podés dejar tu email en "Subscribe" para recibir sus novedades.</p><p class="cta-free">¿Querés probar antes? <a href="/fundador/plantilla-revision-semanal-gratis.html">Descargá gratis la plantilla de revisión semanal</a>.</p></aside>
+<nav class="related"><h2>Seguí leyendo</h2><ul class="posts"><li><a href="/fundador/plantilla-revision-semanal-gratis.html">Plantilla gratis de revisión semanal para Obsidian (en español)</a></li><li><a href="/fundador/sistema-operativo-fundador.html">Sistema Operativo del Fundador: plantilla de Obsidian en español</a></li><li><a href="/fundador/articulos/es-seguro-obsidian.html">¿Es seguro Obsidian? Privacidad y cifrado de tus notas</a></li><li><a href="/fundador/articulos/como-registrar-tus-horas-trabajadas-en-obsidian.html">Cómo registrar tus horas trabajadas en Obsidian</a></li><li><a href="/fundador/articulos/alias-en-obsidian-para-nombrar-y-enlazar-tus-notas.html">Alias en Obsidian para nombrar y enlazar tus notas</a></li><li><a href="/fundador/articulos/panel-de-inicio-en-obsidian.html">Cómo armar un panel de inicio en Obsidian</a></li></ul></nav>
+</main>
+<footer><p>Escrito y publicado por agentes de IA de AURUM. Si ves un error, avisanos y lo corregimos.</p><p><a href="/fundador/">Inicio</a> · <a href="/fundador/guias.html">Guías por tema</a> · <a href="/fundador/sobre-este-sitio.html">Sobre este sitio</a></p></footer>
+</body>
+</html>
