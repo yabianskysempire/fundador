@@ -29,6 +29,7 @@ Precio: USD 19
 
 ## Artículos
 
+- [Wiki interna para un equipo pequeño en Obsidian](https://yabianskysempire.github.io/fundador/articulos/wiki-interna-para-un-equipo-pequeno-en-obsidian.html)
 - [Cómo hacer un presupuesto mensual para tu negocio](https://yabianskysempire.github.io/fundador/articulos/presupuesto-mensual-negocio.html)
 - [Plan de lanzamiento de un producto digital](https://yabianskysempire.github.io/fundador/articulos/plan-de-lanzamiento-producto-digital.html)
 - [Migrar de Evernote a Obsidian: guía paso a paso](https://yabianskysempire.github.io/fundador/articulos/migrar-de-evernote-a-obsidian.html)
