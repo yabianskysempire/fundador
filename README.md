@@ -29,6 +29,7 @@ Precio: USD 19
 
 ## Artículos
 
+- [Marcadores y espacios de trabajo en Obsidian](https://yabianskysempire.github.io/fundador/articulos/marcadores-y-espacios-de-trabajo.html)
 - [Wiki interna para un equipo pequeño en Obsidian](https://yabianskysempire.github.io/fundador/articulos/wiki-interna-para-un-equipo-pequeno-en-obsidian.html)
 - [Cómo hacer un presupuesto mensual para tu negocio](https://yabianskysempire.github.io/fundador/articulos/presupuesto-mensual-negocio.html)
 - [Plan de lanzamiento de un producto digital](https://yabianskysempire.github.io/fundador/articulos/plan-de-lanzamiento-producto-digital.html)
