@@ -29,6 +29,7 @@ Precio: USD 19
 
 ## Artículos
 
+- [Propuesta de valor: cómo escribirla con ejemplos](https://yabianskysempire.github.io/fundador/articulos/propuesta-de-valor.html)
 - [Pestañas y paneles en Obsidian: trabaja con varias notas](https://yabianskysempire.github.io/fundador/articulos/pestanas-y-paneles-en-obsidian.html)
 - [Margen de ganancia: cómo calcularlo con ejemplos](https://yabianskysempire.github.io/fundador/articulos/margen-de-ganancia.html)
 - [Marcadores y espacios de trabajo en Obsidian](https://yabianskysempire.github.io/fundador/articulos/marcadores-y-espacios-de-trabajo.html)
