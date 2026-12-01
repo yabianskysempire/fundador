@@ -29,6 +29,7 @@ Precio: USD 19
 
 ## Artículos
 
+- [Pestañas y paneles en Obsidian: trabaja con varias notas](https://yabianskysempire.github.io/fundador/articulos/pestanas-y-paneles-en-obsidian.html)
 - [Marcadores y espacios de trabajo en Obsidian](https://yabianskysempire.github.io/fundador/articulos/marcadores-y-espacios-de-trabajo.html)
 - [Wiki interna para un equipo pequeño en Obsidian](https://yabianskysempire.github.io/fundador/articulos/wiki-interna-para-un-equipo-pequeno-en-obsidian.html)
 - [Cómo hacer un presupuesto mensual para tu negocio](https://yabianskysempire.github.io/fundador/articulos/presupuesto-mensual-negocio.html)
